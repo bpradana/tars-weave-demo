@@ -1,0 +1,6 @@
+.env
+AGENT.md
+
+.gocache/
+.idea/
+docs/
